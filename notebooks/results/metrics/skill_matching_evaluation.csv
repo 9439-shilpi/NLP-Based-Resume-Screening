@@ -1,0 +1,101 @@
+skill_a,skill_b,actual_match,predicted_match
+python,python3,1,1
+python,py,1,1
+python,pythonn,1,1
+python,pyhton,1,0
+scikit-learn,sklearn,1,1
+scikit-learn,scikit learn,1,1
+javascript,js,1,1
+javascript,java script,1,1
+node.js,nodejs,1,1
+node.js,node js,1,0
+aws,amazon web services,1,1
+power bi,powerbi,1,1
+mysql,my sql,1,1
+postgresql,postgres,1,0
+pytorch,torch,1,0
+tensorflow,tensor flow,1,1
+numpy,num py,1,1
+pandas,panda,1,0
+excel,microsoft excel,1,0
+tableau,table au,1,1
+docker,dockerr,1,1
+kubernetes,k8s,1,0
+linux,gnu linux,1,0
+jira,j ira,1,1
+scrum,scrumm,1,0
+agile,agile methodology,1,0
+spring boot,springboot,1,1
+fastapi,fast api,1,1
+django,djangoo,1,1
+flask,flaskk,1,0
+react,reactjs,1,0
+html,html5,1,0
+css,css3,1,0
+mongodb,mongo db,1,1
+git,git version control,1,0
+azure,microsoft azure,1,0
+siem,security information event management,1,0
+hris,human resource information system,1,0
+machine learning,machine-learning,1,0
+data analysis,data analytics,1,0
+powerpoint,microsoft powerpoint,1,0
+rest api,restful api,1,0
+nlp,natural language processing,1,0
+ci cd,cicd,1,1
+devops,dev ops,1,1
+c sharp,c#,1,0
+dotnet,.net,1,0
+artificial intelligence,ai,1,0
+postgresql,postgre sql,1,1
+jupyter,jupyter notebook,1,0
+sql,mysql,0,0
+java,javascript,0,0
+python,java,0,0
+django,flask,0,0
+react,angular,0,0
+excel,tableau,0,0
+docker,linux,0,0
+aws,azure,0,0
+pandas,numpy,0,0
+tensorflow,pytorch,0,0
+html,css,0,0
+git,jira,0,0
+scrum,kanban,0,0
+machine learning,deep learning,0,0
+data analysis,data engineering,0,0
+siem,firewall,0,0
+recruitment,payroll,0,0
+hris,jira,0,0
+spring boot,fastapi,0,0
+node.js,django,0,0
+c,c++,0,0
+c#,java,0,0
+oracle,mysql,0,0
+mongodb,postgresql,0,0
+power bi,powerpoint,0,0
+statistics,excel,0,0
+linux,windows,0,0
+kubernetes,docker,0,0
+nlp,computer vision,0,0
+agile,waterfall,0,0
+rest api,soap,0,0
+css,javascript,0,0
+tableau,power bi,0,0
+flask,spring boot,0,0
+azure,linux,0,0
+aws,docker,0,0
+python,pandas,0,0
+java,spring boot,0,0
+sql,excel,0,0
+git,github,0,0
+recruitment,employee relations,0,0
+training,interviewing,0,0
+risk management,budget planning,0,0
+network security,data visualization,0,0
+machine learning,statistics,0,0
+fastapi,react,0,0
+numpy,tensorflow,0,0
+scrum,jira,0,0
+hris,ats,0,0
+docker,tableau,0,0

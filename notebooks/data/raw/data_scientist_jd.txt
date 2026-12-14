@@ -1,0 +1,40 @@
+
+Job Title: Data Scientist
+
+We are looking for a Data Scientist to analyse complex datasets,
+identify meaningful patterns and develop data-driven solutions
+that support business decisions.
+
+Responsibilities include collecting, cleaning, processing and
+exploring structured and unstructured data. The candidate will
+perform statistical analysis, build predictive models and
+communicate findings to technical and non-technical teams.
+
+The ideal candidate should have strong knowledge of Python or R,
+SQL, statistics, probability and data analysis. Experience with
+libraries such as Pandas, NumPy and Scikit-learn is expected.
+Knowledge of TensorFlow or PyTorch is beneficial.
+
+Candidates should understand machine learning techniques such
+as regression, classification, clustering and model evaluation.
+Experience with data visualisation tools such as Tableau or
+Power BI is also useful.
+
+The role involves preparing datasets, selecting appropriate
+features, training machine learning models, evaluating their
+performance and improving model accuracy. Candidates may also
+work on natural language processing, predictive analytics and
+other applied machine learning tasks.
+
+A bachelor's or master's degree in Data Science, Computer
+Science, Statistics, Mathematics or Artificial Intelligence
+is preferred. Fresh graduates and experienced professionals
+with relevant knowledge are welcome.
+
+Strong analytical thinking, problem-solving, communication
+and teamwork skills are important. Candidates should be able
+to explain technical results clearly and work collaboratively.
+
+The successful candidate will contribute to real-world
+data science projects and help the organisation make
+better decisions using data and machine learning.

@@ -1,0 +1,41 @@
+
+Job Title: Software Developer
+
+We are looking for a motivated Software Developer to design,
+develop, test and maintain reliable and scalable software
+applications. The candidate will work with a technical team
+to build software solutions that meet business requirements.
+
+Responsibilities include developing backend services,
+building REST APIs, writing clean and maintainable code,
+debugging applications, managing databases and collaborating
+with frontend developers and other engineering teams.
+
+The candidate should have knowledge of programming languages
+such as Java or Python and frameworks such as Spring Boot,
+Django, Flask or React. Understanding JavaScript, HTML and CSS
+will also be useful for application development.
+
+Candidates should understand object-oriented programming,
+data structures, algorithms, database management and software
+development life cycle principles. Experience with SQL,
+relational databases, Git, Docker, automated testing and
+continuous integration tools will be beneficial.
+
+The role involves reviewing code, identifying technical
+problems, improving application performance and participating
+in software testing. The candidate should be comfortable
+working with development teams using Agile methodologies.
+
+A bachelor's or master's degree in Computer Science,
+Information Technology or a related discipline is preferred.
+Fresh graduates and experienced professionals are welcome.
+
+Candidates should demonstrate problem-solving, communication,
+teamwork and adaptability. They should be willing to learn
+new technologies, manage tasks effectively and contribute
+ideas during technical discussions.
+
+The successful candidate will have opportunities to work on
+real-world software projects, improve technical expertise
+and contribute to the development of quality software.

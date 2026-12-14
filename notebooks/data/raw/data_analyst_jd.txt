@@ -1,0 +1,41 @@
+
+Job Title: Data Analyst
+
+We are looking for a Data Analyst to collect, organise, analyse
+and interpret data to support business decisions. The candidate
+will work with different departments to understand business
+requirements and transform raw data into meaningful insights.
+
+Responsibilities include collecting data from multiple sources,
+cleaning datasets, identifying trends, preparing reports and
+creating dashboards. The candidate will analyse business
+performance and communicate findings to relevant stakeholders.
+
+The ideal candidate should have strong knowledge of SQL,
+Microsoft Excel and basic statistics. Experience with Python
+or R for data analysis is desirable. Knowledge of libraries
+such as Pandas and NumPy will be beneficial.
+
+Candidates should have experience or understanding of data
+visualisation tools such as Power BI and Tableau. They should
+be able to prepare charts, dashboards and reports that clearly
+present important business information.
+
+The role involves analysing sales, financial, marketing and
+operational data, identifying patterns and supporting teams
+with evidence-based recommendations. Candidates should also
+understand data validation, data quality and database concepts.
+
+A bachelor's or master's degree in Data Analytics, Statistics,
+Mathematics, Computer Science, Finance or a related field
+is preferred. Fresh graduates and experienced candidates
+are welcome to apply.
+
+Strong analytical thinking, attention to detail, communication,
+problem-solving and teamwork skills are important. Candidates
+should be able to explain analytical findings clearly and
+manage multiple tasks effectively.
+
+The successful candidate will help improve business processes,
+monitor key performance indicators and support data-driven
+decision-making across the organisation.

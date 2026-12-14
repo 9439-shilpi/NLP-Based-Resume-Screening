@@ -1,0 +1,44 @@
+
+Job Title: Cybersecurity Analyst
+
+We are looking for a Cybersecurity Analyst to protect the
+organisation's computer systems, networks and sensitive
+information from security threats and cyberattacks.
+
+Responsibilities include monitoring security alerts, analysing
+potential threats, investigating suspicious activities and
+supporting incident response activities. The candidate will
+help identify vulnerabilities and recommend suitable security
+measures to reduce risks.
+
+The ideal candidate should understand network security,
+operating systems, firewalls, access management and common
+cybersecurity principles. Knowledge of Linux, Python and
+network protocols is desirable.
+
+Experience with security monitoring tools, Security Information
+and Event Management (SIEM) systems, vulnerability assessment
+and network analysis tools will be beneficial. Familiarity
+with tools such as Wireshark, Nmap and security platforms
+is an advantage.
+
+The role involves reviewing security logs, documenting
+incidents, supporting vulnerability assessments and helping
+maintain security policies. Candidates should understand
+basic threat analysis, risk management and incident handling.
+Knowledge of cloud security, identity management and digital
+forensics is also useful.
+
+A bachelor's or master's degree in Cybersecurity, Computer
+Science, Information Technology or a related discipline
+is preferred. Fresh graduates with relevant technical
+knowledge and experienced professionals are welcome.
+
+Strong analytical thinking, attention to detail, problem-solving
+and communication skills are essential. Candidates should
+be responsible, adaptable and able to work with technical
+teams to resolve security issues.
+
+The successful candidate will contribute to improving
+security practices, protecting digital assets and maintaining
+the confidentiality, integrity and availability of information.
