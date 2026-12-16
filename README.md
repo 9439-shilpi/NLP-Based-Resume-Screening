@@ -55,7 +55,7 @@ The CVs and recruiter feedback are synthetic. Shortlist labels are proxy labels 
 Python, Pandas, NumPy, Scikit-learn, Gensim, PyTorch, NLTK and Jupyter Notebook.
 
 
-Submitted by: Sunandana Sahoo
-University: SRH University of Applied Sciences Hamburg
+## Submitted by: Sunandana Sahoo
+SRH University of Applied Sciences Hamburg
 Programme: M.Sc. Applied Data Science & Artificial Intelligence
 Project: Natural Language Processing (NLP)
