@@ -1,0 +1,19 @@
+JD,Precision@10,Recall@10,AP,NDCG@10,MRR,Method
+Cybersecurity Analyst,0.8,1.0,1.0,1.0000000000000002,1.0,tfidf_score
+Data Analyst,0.8,0.6666666666666666,0.9322131572131575,0.866947989864271,1.0,tfidf_score
+Data Scientist,0.6,0.8571428571428571,0.8639455782312924,0.8824642221139222,1.0,tfidf_score
+HR Specialist,0.5,1.0,1.0,0.9999999999999999,1.0,tfidf_score
+IT Project Manager,1.0,1.0,0.9999999999999999,1.0,1.0,tfidf_score
+Software Developer,0.3,1.0,1.0,1.0,1.0,tfidf_score
+Cybersecurity Analyst,0.8,1.0,1.0,1.0000000000000002,1.0,word2vec_score
+Data Analyst,1.0,0.8333333333333334,1.0,1.0,1.0,word2vec_score
+Data Scientist,0.5,0.7142857142857143,0.8390433096315448,0.8104616303452685,1.0,word2vec_score
+HR Specialist,0.5,1.0,1.0,0.9999999999999999,1.0,word2vec_score
+IT Project Manager,1.0,1.0,0.9999999999999999,1.0,1.0,word2vec_score
+Software Developer,0.3,1.0,1.0,1.0,1.0,word2vec_score
+Cybersecurity Analyst,0.6,0.75,0.8206908831908832,0.8358912271816661,1.0,fused_score
+Data Analyst,0.8,0.6666666666666666,0.7269221519221519,0.685119869332369,0.5,fused_score
+Data Scientist,0.5,0.7142857142857143,0.7488328664799253,0.783582028747806,1.0,fused_score
+HR Specialist,0.5,1.0,1.0,0.9999999999999999,1.0,fused_score
+IT Project Manager,1.0,1.0,0.9999999999999999,1.0,1.0,fused_score
+Software Developer,0.3,1.0,1.0,1.0,1.0,fused_score

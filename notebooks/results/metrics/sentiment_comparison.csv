@@ -1,0 +1,5 @@
+Model,Features,Macro-F1
+Linear SVM,TF-IDF,1.0
+Linear SVM,Word2Vec,0.7698209718670077
+Neural Network,TF-IDF,1.0
+Neural Network,Word2Vec,1.0

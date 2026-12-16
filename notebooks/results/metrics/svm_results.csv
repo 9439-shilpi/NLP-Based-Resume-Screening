@@ -1,0 +1,2 @@
+Model,Learning Rate,Epochs,Lambda,Accuracy,Precision,Recall,F1-score
+From-scratch Linear SVM,0.001,50,0.001,0.8333333333333334,0.0,0.0,0.0

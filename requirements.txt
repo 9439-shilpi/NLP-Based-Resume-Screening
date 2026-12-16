@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+scipy
+gensim
+torch
+nltk
+matplotlib
+seaborn
+rapidfuzz
+joblib
+jupyter
+ipykernel
